@@ -1,0 +1,58 @@
+{
+  "model": "Transformer",
+  "config": {
+    "lr": 0.0003,
+    "epochs": 30,
+    "evals_per_epoch": 1,
+    "patience": 4,
+    "head_epochs": 0,
+    "head_lr": 0.001,
+    "batch_size": 128,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "dropout": 0.1,
+    "layers": 4,
+    "width": 256
+  },
+  "val_scores": {
+    "log_loss": 1.0386478370800645,
+    "macro_f1": 0.4391364956103412,
+    "accuracy": 0.4487889983579639,
+    "ab_accuracy": 0.6398650548214788,
+    "epoch": 3.0
+  },
+  "search": {
+    "space": {
+      "lr": [
+        0.0003,
+        0.001,
+        0.003
+      ],
+      "layers": [
+        2,
+        4,
+        6
+      ],
+      "width": [
+        128,
+        256,
+        384
+      ],
+      "dropout": [
+        0.1,
+        0.2
+      ]
+    },
+    "n_trials": 16,
+    "settings": {
+      "epochs": 30,
+      "patience": 4,
+      "batch_size": 128
+    }
+  },
+  "n_parameters": 7807234,
+  "n_trained_parameters": 7807234,
+  "n_train_votes": 69520,
+  "n_refit_votes": 79264,
+  "device": "cuda"
+}

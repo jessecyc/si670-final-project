@@ -1,0 +1,14 @@
+# data: rebuilt by preprocessing.py / embeddings.py
+data/raw/
+data/processed/
+
+# Hugging Face downloads (pretrained checkpoints)
+.si670-hf-cache/
+
+# trained weights: rebuilt by the model notebooks (tuning.csv, best.json and predictions/ stay in git)
+*.pt
+*.joblib
+
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,56 @@
+{
+  "model": "BiGRU",
+  "config": {
+    "lr": 0.001,
+    "epochs": 30,
+    "evals_per_epoch": 1,
+    "patience": 4,
+    "head_epochs": 0,
+    "head_lr": 0.001,
+    "batch_size": 128,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "dropout": 0.2,
+    "layers": 1,
+    "width": 256
+  },
+  "val_scores": {
+    "log_loss": 1.038302358455091,
+    "macro_f1": 0.4443363744751547,
+    "accuracy": 0.4535098522167488,
+    "ab_accuracy": 0.6387405116671352,
+    "epoch": 2.0
+  },
+  "search": {
+    "space": {
+      "lr": [
+        0.0003,
+        0.001,
+        0.003
+      ],
+      "layers": [
+        1,
+        2
+      ],
+      "width": [
+        128,
+        256
+      ],
+      "dropout": [
+        0.1,
+        0.2
+      ]
+    },
+    "n_trials": 16,
+    "settings": {
+      "epochs": 30,
+      "patience": 4,
+      "batch_size": 128
+    }
+  },
+  "n_parameters": 5372162,
+  "n_trained_parameters": 5372162,
+  "n_train_votes": 69520,
+  "n_refit_votes": 79264,
+  "device": "cuda"
+}

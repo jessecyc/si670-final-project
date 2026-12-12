@@ -1,0 +1,46 @@
+{
+  "model": "Qwen3_QLoRA",
+  "config": {
+    "lr": 5e-05,
+    "epochs": 2,
+    "evals_per_epoch": 4,
+    "patience": 3,
+    "head_epochs": 3,
+    "head_lr": 0.001,
+    "batch_size": 32,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "dropout": 0.1,
+    "layers": null,
+    "width": null
+  },
+  "val_scores": {
+    "log_loss": 1.01919539590343,
+    "macro_f1": 0.46464206933160135,
+    "accuracy": 0.4736247947454844,
+    "ab_accuracy": 0.6509699184706214,
+    "epoch": 0.5
+  },
+  "search": {
+    "space": {
+      "lr": [
+        5e-05,
+        0.0001,
+        0.0002
+      ]
+    },
+    "n_trials": null,
+    "settings": {
+      "head_epochs": 3,
+      "epochs": 2,
+      "evals_per_epoch": 4,
+      "patience": 3,
+      "batch_size": 32
+    }
+  },
+  "n_parameters": 724734210,
+  "n_trained_parameters": 10844418,
+  "n_train_votes": 69520,
+  "n_refit_votes": 79264,
+  "device": "cuda"
+}

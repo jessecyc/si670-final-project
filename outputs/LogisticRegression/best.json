@@ -1,0 +1,13 @@
+{
+  "model": "LogisticRegression",
+  "C": 0.01,
+  "val_scores": {
+    "val_log_loss": 1.0356921218653479,
+    "val_macro_f1": 0.44848619023570385,
+    "val_accuracy": 0.46130952380952384,
+    "val_ab_accuracy": 0.6400056227157718
+  },
+  "n_features": 1042,
+  "n_train_rows": 139040,
+  "n_refit_rows": 158528
+}

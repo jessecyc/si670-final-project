@@ -1,0 +1,47 @@
+{
+  "model": "mDeBERTaV3",
+  "config": {
+    "lr": 1e-05,
+    "epochs": 3,
+    "evals_per_epoch": 4,
+    "patience": 4,
+    "head_epochs": 3,
+    "head_lr": 0.001,
+    "batch_size": 32,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "dropout": 0.1,
+    "layers": null,
+    "width": null
+  },
+  "val_scores": {
+    "log_loss": 1.0315059379941274,
+    "macro_f1": 0.4506175444383385,
+    "accuracy": 0.4573070607553366,
+    "ab_accuracy": 0.6414113016587012,
+    "epoch": 1.0
+  },
+  "search": {
+    "space": {
+      "lr": [
+        5e-06,
+        1e-05,
+        2e-05,
+        3e-05
+      ]
+    },
+    "n_trials": null,
+    "settings": {
+      "head_epochs": 3,
+      "epochs": 3,
+      "evals_per_epoch": 4,
+      "patience": 4,
+      "batch_size": 32
+    }
+  },
+  "n_parameters": 278771458,
+  "n_trained_parameters": 278771458,
+  "n_train_votes": 69520,
+  "n_refit_votes": 79264,
+  "device": "cuda"
+}

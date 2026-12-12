@@ -1,0 +1,16 @@
+{
+  "model": "LightGBM",
+  "colsample_bytree": 0.5,
+  "min_child_samples": 100,
+  "num_leaves": 63,
+  "iterations": 231,
+  "val_scores": {
+    "log_loss": 1.03501790513979,
+    "macro_f1": 0.4499377238843083,
+    "accuracy": 0.4664408866995074,
+    "ab_accuracy": 0.6394433511386
+  },
+  "n_features": 558,
+  "n_train_rows": 139040,
+  "n_refit_rows": 158528
+}
